@@ -1,7 +1,9 @@
 # Gear Oracle — Smart Bike Maintenance & Setup MVP
 
 > **Manutenzione predittiva e gestione setup 1-tap per ciclisti MTB ed Enduro.**  
+
 > Progetto sviluppato per il corso *Innovation and Business in ICT* (Università di Trento, A.A. 2026/2027).
+
 > **Nota importante:** Questo repository contiene un **prototipo interattivo (MVP)** a scopo di validazione, non il prodotto finale. L'applicazione non è ancora collegata alle API reali di Strava/Garmin e non ha un database cloud: tutte le uscite, i calcoli di usura e le impostazioni sono simulati localmente nel browser.
 
 
