@@ -43,14 +43,14 @@ React 19 · Vite · Tailwind CSS 4 · lucide-react
 ## 🚀 Come avviare il prototipo
 
 ### Opzione 1 — Demo online (nessuna installazione)
-👉 **https://INSERISCI-QUI-IL-LINK.vercel.app**
+👉 **https://gear-oracle.vercel.app**
 Funziona da smartphone e da desktop.
 
 ### Opzione 2 — In locale
 Serve [Node.js](https://nodejs.org) (versione LTS).
 
 ```bash
-git clone https://github.com/TUO-USERNAME/gear-oracle.git
+git clone https://github.com/mikiichillo/gear-oracle.git
 cd gear-oracle
 npm install
 npm run dev
