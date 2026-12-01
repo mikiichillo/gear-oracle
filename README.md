@@ -1,13 +1,13 @@
-# ⚙️ Gear Oracle — Smart Bike Maintenance & Setup MVP
+# Gear Oracle — Smart Bike Maintenance & Setup MVP
 
 > **Manutenzione predittiva e gestione setup 1-tap per ciclisti MTB ed Enduro.**  
 > Progetto sviluppato per il corso *Innovation and Business in ICT* (Università di Trento, A.A. 2026/2027).
-> ⚠️ **Nota importante:** Questo repository contiene un **prototipo interattivo (MVP)** a scopo di validazione, non il prodotto finale. L'applicazione non è ancora collegata alle API reali di Strava/Garmin e non ha un database cloud: tutte le uscite, i calcoli di usura e le impostazioni sono simulati localmente nel browser.
+> **Nota importante:** Questo repository contiene un **prototipo interattivo (MVP)** a scopo di validazione, non il prodotto finale. L'applicazione non è ancora collegata alle API reali di Strava/Garmin e non ha un database cloud: tutte le uscite, i calcoli di usura e le impostazioni sono simulati localmente nel browser.
 
 
 ---
 
-## 📖 Cos'è Gear Oracle?
+## Cos'è Gear Oracle?
 
 I ciclisti regolari (in particolare nelle discipline **MTB, Enduro, Trail e Downhill**) affrontano costi ricorrenti e guasti evitabili perché l'usura dei componenti non dipende solo dai chilometri percorsi, ma da **dislivello negativo, fango, meteo e stile di guida**. Oggi queste informazioni sono frammentate tra memoria, note sparse sul telefono, chat private e fogli Excel.
 
@@ -17,7 +17,7 @@ I ciclisti regolari (in particolare nelle discipline **MTB, Enduro, Trail e Down
 
 ---
 
-## 🎯 Obiettivo dell'MVP (Validation Experiment)
+## Obiettivo dell'MVP (Validation Experiment)
 
 Questo prototipo non è il prodotto finale, ma un **Minimum Viable Product interattivo** costruito per validare due ipotesi critiche emerse durante la fase di *Customer Discovery*:
 * **Usabilità e zero attrito (Friction Test):** verificare che i rider riescano a registrare una manutenzione o cambiare assetto in pochi secondi, superando il limite delle app esistenti che vengono abbandonate perché troppo macchinose.
@@ -25,25 +25,25 @@ Questo prototipo non è il prodotto finale, ma un **Minimum Viable Product inter
 
 ---
 
-## ✨ Funzionalità del Prototipo
+## Funzionalità del Prototipo
 
-* **⚡ Simula Uscita Strava:** *simula* l'importazione di una nuova uscita (Paganella, Monte Bondone, Val di Sole) con condizioni diverse di fango e terreno, aggiornando dinamicamente le barre di usura dei componenti (senza connessione reale ad account Strava).
-* **🔧 Usura Smart & 1-Tap Reset:** mostra la percentuale di usura di ogni componente, i fattori che l'hanno causata (es. fango/discesa) e permette di azzerare il contatore con un click dopo la manutenzione.
-* **🎛️ Setup 1-Tap:** tre preset (*Asciutto/Park*, *Bagnato/Fango*, *Gara Enduro*) con pressione gomme e click di sospensioni modificabili al volo.
-* **📋 Attiva Bici & Log Segnali:** form finale per raccogliere le pre-iscrizioni dei tester, con un pannello "Modalità Team UniTN" in fondo alla pagina per copiare i dati raccolti.
+* **Simula Uscita Strava:** *simula* l'importazione di una nuova uscita (Paganella, Monte Bondone, Val di Sole) con condizioni diverse di fango e terreno, aggiornando dinamicamente le barre di usura dei componenti (senza connessione reale ad account Strava).
+* **Usura Smart & 1-Tap Reset:** mostra la percentuale di usura di ogni componente, i fattori che l'hanno causata (es. fango/discesa) e permette di azzerare il contatore con un click dopo la manutenzione.
+* **Setup 1-Tap:** tre preset (*Asciutto/Park*, *Bagnato/Fango*, *Gara Enduro*) con pressione gomme e click di sospensioni modificabili al volo.
+* **Attiva Bici & Log Segnali:** form finale per raccogliere le pre-iscrizioni dei tester, con un pannello "Modalità Team UniTN" in fondo alla pagina per copiare i dati raccolti.
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 React 19 · Vite · Tailwind CSS 4 · lucide-react
 
 ---
 
-## 🚀 Come avviare il prototipo
+## Come avviare il prototipo
 
 ### Opzione 1 — Demo online (nessuna installazione)
-👉 **https://gear-oracle.vercel.app**
+**https://gear-oracle.vercel.app**
 Funziona da smartphone e da desktop.
 
 ### Opzione 2 — In locale
@@ -59,4 +59,4 @@ npm run dev
 Apri poi **http://localhost:5173**.
 *(Consigliato)* Da desktop, apri gli strumenti per sviluppatori (`F12`) e attiva la vista **Mobile** per testarlo come su smartphone.
 
-> ℹ️ I dati inseriti nel form restano solo nel browser e si azzerano ricaricando la pagina.
+> I dati inseriti nel form restano solo nel browser e si azzerano ricaricando la pagina.
